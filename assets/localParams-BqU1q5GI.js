@@ -1,0 +1,1 @@
+var e={appId:`actyvia-local`,token:`device`,functionsVersion:void 0,appBaseUrl:``};export{e as t};

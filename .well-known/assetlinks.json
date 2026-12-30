@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.theactyvia.app",
+      "sha256_cert_fingerprints": [
+        "55:A0:BA:C1:A9:38:34:90:19:0C:51:E0:0B:69:D8:73:EB:DC:5F:A0:B2:9C:90:4A:DC:FF:95:25:99:F1:D5:4F"
+      ]
+    }
+  }
+]

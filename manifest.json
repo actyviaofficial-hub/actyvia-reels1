@@ -1,0 +1,32 @@
+{
+  "name": "ACTYVIA — Channel ideas into action.",
+  "short_name": "ACTYVIA",
+  "description": "A calm, premium companion that turns ideas into daily action across mind, focus, body and growth.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07090D",
+  "theme_color": "#07090D",
+  "icons": [
+    {
+      "src": "/actyvia-launcher-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/actyvia-launcher-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Tasks", "short_name": "Tasks", "url": "/focus" },
+    { "name": "Insights", "short_name": "Insights", "url": "/insights" },
+    { "name": "Challenges", "short_name": "Challenges", "url": "/missions" },
+    { "name": "Mind", "short_name": "Mind", "url": "/mind" },
+    { "name": "Body", "short_name": "Body", "url": "/body" }
+  ]
+}
