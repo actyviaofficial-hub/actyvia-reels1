@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-Cl3nUQcN.js";import{t}from"./PageTransition-DOfO7Xnc.js";import{rt as n}from"./index-ATUYfRCs.js";var r=e();function i(){return(0,r.jsx)(t,{pageKey:`widgets`,children:(0,r.jsx)(`div`,{className:`mx-auto max-w-2xl px-4 pb-32 pt-[max(1.25rem,env(safe-area-inset-top))]`,children:(0,r.jsx)(n,{})})})}export{i as default};

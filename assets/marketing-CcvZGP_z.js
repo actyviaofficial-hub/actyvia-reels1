@@ -1,0 +1,1 @@
+var e={instagram:`https://www.instagram.com/actyvia_official`,tiktok:``,youtube:`https://www.youtube.com/channel/UCg5S5OPA_j33DyZoNfl4k_Q`},t=`https://github.com/actyviaofficial-hub/actyvia-reels1/raw/main/app/ACTYVIA.apk`;export{e as n,t};
