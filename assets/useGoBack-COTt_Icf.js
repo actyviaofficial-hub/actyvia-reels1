@@ -1,1 +1,0 @@
-import{d as e,f as t}from"./dist-BY9wrOap.js";function n(n=`/`){let r=t(),i=e();return()=>{i.key!=="default"&&window.history.length>1?r(-1):r(n,{replace:!0})}}export{n as t};
